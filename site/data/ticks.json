@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:27:31.719Z",
-  "lastSuccessAt": "2026-12-05T20:27:31.719Z",
+  "generatedAt": "2026-12-06T07:28:35.060Z",
+  "lastSuccessAt": "2026-12-06T07:28:35.060Z",
   "configErrors": [],
   "climbers": [
     {
@@ -10,10 +10,10 @@
       "profileUrl": "https://www.mountainproject.com/user/200484813/cam-maam/ticks",
       "status": "ok",
       "error": null,
-      "lastAttemptAt": "2026-12-05T20:27:31.719Z",
-      "lastSuccessAt": "2026-12-05T20:27:31.719Z",
+      "lastAttemptAt": "2026-12-06T07:28:35.060Z",
+      "lastSuccessAt": "2026-12-06T07:28:35.060Z",
       "seededAt": "2026-10-16T01:24:11.236Z",
-      "tickCount": 106
+      "tickCount": 107
     },
     {
       "id": "201670934",
@@ -21,13 +21,31 @@
       "profileUrl": "https://www.mountainproject.com/user/201670934/reece-james/ticks",
       "status": "ok",
       "error": null,
-      "lastAttemptAt": "2026-12-05T20:27:31.719Z",
-      "lastSuccessAt": "2026-12-05T20:27:31.719Z",
+      "lastAttemptAt": "2026-12-06T07:28:35.060Z",
+      "lastSuccessAt": "2026-12-06T07:28:35.060Z",
       "seededAt": "2026-10-16T01:24:11.236Z",
       "tickCount": 74
     }
   ],
   "ticks": [
+    {
+      "id": "200484813:4faf9689",
+      "climberId": "200484813",
+      "climberName": "cam-maam",
+      "route": "Tick: Annie Oh!",
+      "grade": "5.8+",
+      "url": "https://www.mountainproject.com/route/105801570/annie-oh",
+      "areaPath": [],
+      "area": null,
+      "published": "2026-12-05T21:09:15.000Z",
+      "climbDate": null,
+      "dateSource": "published",
+      "sortDate": "2026-12-05T21:09:15.000Z",
+      "style": null,
+      "notes": null,
+      "firstSeenAt": "2026-12-06T07:28:35.060Z",
+      "baseline": false
+    },
     {
       "id": "200484813:9d6413c1",
       "climberId": "200484813",
